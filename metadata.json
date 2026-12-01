@@ -1,0 +1,6 @@
+{
+  "name": "Gram",
+  "description": "B2B wholesale and export agri-food marketplace connecting regional growers, processors, wholesalers, and commercial buyers across Algeria and Mediterranean trade corridors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
